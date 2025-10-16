@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>MUSAYAGOTTEN</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #00f0ff, #ff00c8);
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 5em;
+      margin-top: 20vh;
+      animation: glow 2s ease-in-out infinite alternate;
+      letter-spacing: 5px;
+      text-shadow: 0 0 20px #fff, 0 0 40px #ff00c8, 0 0 60px #00f0ff;
+    }
+
+    @keyframes glow {
+      from {
+        text-shadow: 0 0 10px #fff, 0 0 20px #ff00c8, 0 0 30px #00f0ff;
+      }
+      to {
+        text-shadow: 0 0 20px #fff, 0 0 40px #ff00c8, 0 0 60px #00f0ff;
+      }
+    }
+
+    .authors {
+      font-size: 1.8em;
+      margin-top: 20px;
+      animation: fadeIn 2s ease forwards;
+    }
+
+    footer {
+      position: absolute;
+      bottom: 10px;
+      width: 100%;
+      font-size: 0.9em;
+      color: #eee;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <h1>MUSAYAGOTTEN</h1>
+  <div class="authors">
+    By: <strong>erdinc8750</strong> and <strong>emırlqq31</strong>
+  </div>
+  <footer>
+    © 2025 All rights reserved. This project is protected by copyright law.
+  </footer>
+</body>
+</html>
